@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+.vercel
+__pycache__
+*.db
+*.sqlite3
+.DS_Store
